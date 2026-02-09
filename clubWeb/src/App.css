@@ -1,0 +1,119 @@
+/* @import "tailwindcss"; */
+/* Hide all content by default */
+/* Hide content by default */
+.slider-one_content-inner h1,
+.slider-one_content-inner .slider-one_title,
+.slider-one_content-inner .slider-one_buttons {
+  opacity: 0;
+  transform: translateY(100px); /* slide up animation */
+  transition: all 0.8s ease;
+}
+
+/* Show content only on active slide */
+.swiper-slide-active .slider-one_content-inner h1,
+.swiper-slide-active .slider-one_content-inner .slider-one_title,
+.swiper-slide-active .slider-one_content-inner .slider-one_buttons {
+  opacity: 1;
+  transform: translateY(0);
+}
+.slider-one_title {
+  writing-mode: sideways-lr;  /* Makes text vertical */
+  transform: rotate(360deg); /* Rotates to read from bottom to top */
+  text-transform: uppercase; /* Makes all letters uppercase */
+  letter-spacing: 2px;       /* Optional: Adds spacing between letters */
+  font-size: 14px;           /* Adjust to match visual size */
+  color: white;              /* White text */
+  font-weight: 500;  
+  
+    height: 200px;
+    position: absolute;
+    left: 4px;
+    top: 60px;        /* Semi-bold like in image */
+}
+
+.slider-one_image-layer::before {
+  height: 110vh;
+}
+
+.table thead th {
+  background-color: #003d7a;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.table tbody td {
+  color: #333;
+  font-weight: 500;
+}
+h3 {
+  letter-spacing: 0.5px;
+}
+
+.waves {
+  width: 100%;
+  height: 120px;
+  min-height: 100px;
+  max-height: 150px;
+}
+
+.parallax > use {
+  animation: move-forever 25s cubic-bezier(.55, .5, .45, .5) infinite;
+}
+
+.parallax > use:nth-child(1) {
+  animation-delay: -2s;
+  animation-duration: 7s;
+}
+
+.parallax > use:nth-child(2) {
+  animation-delay: -3s;
+  animation-duration: 10s;
+}
+
+.parallax > use:nth-child(3) {
+  animation-delay: -4s;
+  animation-duration: 13s;
+}
+
+.parallax > use:nth-child(4) {
+  animation-delay: -5s;
+  animation-duration: 20s;
+}
+
+@keyframes move-forever {
+  0% {
+    transform: translate3d(-90px, 0, 0);
+  }
+  100% {
+    transform: translate3d(85px, 0, 0);
+  }
+}
+
+
+/* Team section */
+
+
+
+
+
+
+
+
+
+
+
+
+/* .swiper-slide-active .content-box h1 {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.swiper-slide-active .content-box .title {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.swiper-slide-active .content-box .buttons-box {
+    opacity: 1;
+    transform: translateX(0);
+} */

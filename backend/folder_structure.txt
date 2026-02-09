@@ -1,0 +1,61 @@
+Folder PATH listing for volume DATA
+Volume serial number is 4CE2-0829
+D:.
+|   folder_structure.txt
+|   package-lock.json
+|   package.json
+|   server.js
+|   
++---models
+|       Contact.js
+|       Donation.js
+|       News.js
+|       Page.js
+|       PhotoGallery.js
+|       Report.js
+|       Team.js
+|       Video.js
+|       
++---node_modules
+           
++---routes
+|       contacts.js
+|       donations.js
+|       gallery.js
+|       newsRoutes.js
+|       pages.js
+|       reports.js
+|       team.js
+|       videoRoutes.js
+|       
+\---uploads
+    |   1757310870282-SEED_ANNUAL_REPORT.pdf
+    |   1757419681793-DEMO_Testing.pdf
+    |   1757420491431-DEMO_Testing.pdf
+    |   1757422953451-DEMO_Testing.pdf
+    |   1757436471725-test.png
+    |   1757482514842-demoo.jpeg
+    |   1757567752721-demo.pdf
+    |   1757567846751-demoo.jpeg
+    |   1757567985402-demo.pdf
+    |   1757763103232-SEED ANNUAL REPORT-2022-23.pdf
+    |   1757763112975-IGR CERTIFICAATE OF SEED -Organisation.pdf
+    |   
+    +---gallery
+    |       1757518023533-demoo.jpeg
+    |       1757569681519-Screenshot_2025-08-27_210401.png
+    |       
+    +---news
+    |       1757762462680.pdf
+    |       1757763162452.pdf
+    |       
+    +---pages
+    |       1757930745322-Screenshot_2025-09-01_105036.png
+    |       1757930757946-Screenshot_2025-08-26_104625.png
+    |       1757931252454-Screenshot_2025-09-01_133220.png
+    |       
+    \---team
+            1757572862255-demoo.jpeg
+            1757573460733-noimage.jpg
+            1757573561580-noimage.jpg
+            
